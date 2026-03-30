@@ -1,0 +1,10 @@
+failed_logins,unusual_ip,malware_detected,traffic_spike,threat
+15,1,0,0,Brute Force
+2,1,0,0,Suspicious
+0,0,1,0,Malware
+1,0,0,1,DDoS
+20,1,0,0,Brute Force
+0,0,1,0,Malware
+3,1,0,0,Suspicious
+0,0,0,1,DDoS
+12,1,0,0,Brute Force
